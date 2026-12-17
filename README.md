@@ -18,14 +18,6 @@ The aim is to acquire a PPG signal, process it, detect individual pulse beats, a
 | Solderless breadboard | 1 | Circuit prototyping |
 | Male-to-male jumper wires | As needed | Circuit connections |
 
-### Hardware for future expansion
-
-| Component | Purpose |
-| --- | --- |
-| 1.3-inch OLED display, 128 × 64, I2C (SH1106) | Displaying heart rate and signal information |
-| Male-to-female and female-to-female jumper wires | Connecting additional modules |
-| Arduino Multi-Function Shield | Optional display and user input |
-
 ## Software and tools
 
 - Arduino IDE
@@ -33,23 +25,7 @@ The aim is to acquire a PPG signal, process it, detect individual pulse beats, a
 - Arduino Serial Plotter for initial signal visualization
 - Python for further signal analysis and visualization (planned)
 
-## Development roadmap
 
-- [x] Select and obtain the main hardware components.
-- [x] Install Arduino IDE.
-- [ ] Test the Arduino Uno R3.
-- [ ] Connect and configure the PPG sensor.
-- [ ] Acquire and visualize the analog PPG signal.
-- [ ] Investigate signal filtering and noise reduction.
-- [ ] Implement pulse detection and heart rate estimation.
-- [ ] Integrate the OLED display.
-- [ ] Develop a Python-based monitoring and data logging application.
-- [ ] Compare measurements with a reference device and evaluate accuracy.
-- [ ] Document the final prototype and results.
-
-## Current status
-
-Hardware preparation. Circuit assembly, programming, and measurements have not yet been completed.
 
 ## Intended use
 
