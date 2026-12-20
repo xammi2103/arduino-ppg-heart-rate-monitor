@@ -1,12 +1,13 @@
+
 # Arduino PPG Heart Rate Monitor
 
 An educational biomedical engineering project focused on designing and implementing an optical heart rate monitoring system using photoplethysmography (PPG) and Arduino.
 
-## Project objective
+## Project Objective
 
 The aim is to acquire a PPG signal, process it, detect individual pulse beats, and estimate heart rate in beats per minute (BPM). The project will also explore signal visualization, measurement quality, and validation against a reference device.
 
-## Hardware components
+## Hardware Components
 
 | Component | Quantity | Purpose |
 | --- | ---: | --- |
@@ -18,24 +19,23 @@ The aim is to acquire a PPG signal, process it, detect individual pulse beats, a
 | Solderless breadboard | 1 | Circuit prototyping |
 | Male-to-male jumper wires | As needed | Circuit connections |
 
-## Software and tools
+## Software and Tools
 
 - Arduino IDE
 - C/C++ for microcontroller programming
+- Arduino Serial Monitor
 - Arduino Serial Plotter for initial signal visualization
+- Tinkercad Circuits for hardware documentation
 - Python for further signal analysis and visualization (planned)
 
-### Planned Hardware Expansion
+## Planned Hardware Expansion
 
 - 1.3-inch OLED display, 128 × 64, I2C (SH1106)
-- Solderless breadboard
 - Additional jumper wires
 
 ## Hardware Configuration – V1
 
-![V1 Wiring Diagram](hardware/circuit_v1_tinkercad.png)
-
-[View the electrical schematic (PDF)](hardware/circuit_v1.pdf)
+![V1 Wiring Diagram](circuit_v1_tinkercad.png)
 
 The wiring diagram was created using Tinkercad Circuits. The SEN0203 sensor is symbolically represented by a pin header due to component availability.
 
@@ -47,7 +47,7 @@ The wiring diagram was created using Tinkercad Circuits. The SEN0203 sensor is s
 | VCC | 5V | Red |
 | Signal | A0 | Green |
 
-
-## Intended use
+## Intended Use
 
 This project is intended for educational and experimental purposes. It is not a validated medical device and must not be used for clinical diagnosis or medical decisions.
+
